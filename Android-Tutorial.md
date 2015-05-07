@@ -51,7 +51,10 @@ Dive In
 
 + Add the following usings to your MainActivity:
 ```C#
+using System.Threading.Tasks;
+
 using Android.Telephony;
+
 using DigitimateSharp;
 using Result = DigitimateSharp.Result;
 ```
