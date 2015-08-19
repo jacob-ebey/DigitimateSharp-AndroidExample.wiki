@@ -1,6 +1,6 @@
 Digitimate
 ==========
-Digitimate is an up and coming service for verifying users mobile numbers. This tutorial will show you have to easily integrate mobile number verification in your android application using DigitimateSharp.
+Digitimate is an up and coming service for verifying users mobile numbers. This tutorial will show you how to easily integrate mobile number verification in your android application using DigitimateSharp.
 
 Flow
 ----
